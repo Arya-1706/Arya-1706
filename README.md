@@ -58,7 +58,7 @@ _Google Developer Groups - On Campus, IET-DAVV (January 2025 - October 2025)_
   <a href="mailto:aryajha697@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/aryajha17"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://github.com/Arya-1706"><img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://arya-1706.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-ff69b4?style=for-the-badge"/></a>
+  <a href="https://portfolio-jgai.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-ff69b4?style=for-the-badge"/></a>
 </p>
 
 ---
