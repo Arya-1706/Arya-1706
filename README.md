@@ -41,7 +41,7 @@
 **Events & Marketing Head**  
 _Entrepreneurship Cell IET-DAVV (December 2024 – Present)_  
 - Led planning of FO'25 and YEC 2.0
-- Managed 150+ volunteers
+- Managed 200+ volunteers
 - Organized events for 1500+ attendees
 
 **Marketing Team Coordinator**  
